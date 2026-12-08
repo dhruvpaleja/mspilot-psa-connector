@@ -1,0 +1,13 @@
+{
+  "_note": "Per-tenant policy. mask = the model sees a numbered token, restored on the way back. withhold = the model never sees it and it can't be restored. allow = passes through.",
+  "harbor-dental": {
+    "label": "Dental clinic (health data)",
+    "policy": { "CLIENT": "mask", "PERSON": "mask", "EMAIL": "mask", "PHONE": "mask", "CARD": "withhold", "SSN": "withhold", "SIN": "withhold", "SECRET": "withhold", "IP": "allow" },
+    "tools": ["search_tickets", "get_ticket", "add_ticket_note"]
+  },
+  "northline-cpa": {
+    "label": "Accounting firm (tax data)",
+    "policy": { "CLIENT": "mask", "PERSON": "mask", "EMAIL": "mask", "PHONE": "mask", "CARD": "withhold", "SSN": "withhold", "SIN": "withhold", "SECRET": "withhold", "IP": "mask" },
+    "tools": ["search_tickets", "get_ticket"]
+  }
+}

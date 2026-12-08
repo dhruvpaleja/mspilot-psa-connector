@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Inter"; src: url("./fonts/inter.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "JBMono"; src: url("./fonts/jb400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JBMono", ui-monospace, monospace;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --color-bg: #1c1c1c;
+  --color-bg2: #151515;
+  --color-card: #242424;
+  --color-card2: #2c2c2c;
+  --color-line: #333333;
+  --color-cream: #f5f0e8;
+  --color-sand: #e5e0d8;
+  --color-stone: #c9c5be;
+  --color-mute: #888888;
+  --color-terra: #d4715e;
+  --color-sage: #7a9e7e;
+  --color-gold: #e0b36a;
+}
+
+html { background: var(--color-bg); color: var(--color-cream); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); overflow-x: hidden; }
+::selection { background: #d4715e55; }
+
+.kin { font-weight: 800; letter-spacing: -0.05em; line-height: 0.95; }
+.ser { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+.mono { font-family: var(--font-mono); letter-spacing: 0; font-variant-ligatures: none; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--color-mute); }
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 8px; padding: .8rem 1.15rem; font-weight: 600; font-size: 15px; transition: transform .2s, background .2s, color .2s, border-color .2s; }
+.btn:hover { transform: translateY(-1px); }
+.grain { background-image: radial-gradient(#ffffff08 1px, transparent 1px); background-size: 3px 3px; }
+
+@keyframes marq { to { transform: translateX(-50%); } }
+.marq { animation: marq 60s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+@keyframes blink { 50% { opacity: 0 } }
+.caret { animation: blink 1s step-end infinite; }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #ffffff22 transparent; }
+
+@media (prefers-reduced-motion: reduce) { .marq, .caret { animation: none; } }

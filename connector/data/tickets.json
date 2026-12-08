@@ -1,0 +1,49 @@
+{
+  "_note": "Made-up sample data in the shape of PSA service tickets. No real people or companies.",
+  "tenants": {
+    "harbor-dental": {
+      "company": { "id": 301, "name": "Harbor Family Dental" },
+      "contacts": [
+        { "id": 9001, "name": "Maria Okafor", "email": "maria.okafor@harborfamilydental.com", "phone": "(416) 555-0142" },
+        { "id": 9002, "name": "Dev Raman", "email": "dev@harborfamilydental.com", "phone": "(416) 555-0199" }
+      ],
+      "tickets": [
+        {
+          "id": 48213, "status": "New", "priority": "High",
+          "summary": "Front desk can't open the patient scheduling app",
+          "contactId": 9001,
+          "initialDescription": "Hi, this is Maria Okafor at Harbor Family Dental. Since this morning the scheduling app on FRONTDESK-02 (10.20.4.31) says the licence expired. We have 14 patients booked today. You can call me at (416) 555-0142 or Dev Raman on his cell (416) 555-0199.",
+          "notes": [
+            { "by": "tech", "text": "Remoted in. Licence server reachable. Vendor portal login is dev@harborfamilydental.com." }
+          ]
+        },
+        {
+          "id": 48227, "status": "In Progress", "priority": "Medium",
+          "summary": "Card terminal receipts emailing wrong address",
+          "contactId": 9002,
+          "initialDescription": "Dev Raman here. Receipts from the card terminal go to maria.okafor@harborfamilydental.com instead of billing. Test charge on card 4111 1111 1111 1111 went through fine. Patient Jordan Lee asked why he got no receipt.",
+          "notes": []
+        }
+      ],
+      "extraNames": ["Jordan Lee"]
+    },
+    "northline-cpa": {
+      "company": { "id": 412, "name": "Northline CPA" },
+      "contacts": [
+        { "id": 9101, "name": "Priya Shah", "email": "priya@northlinecpa.ca", "phone": "(604) 555-0110" }
+      ],
+      "tickets": [
+        {
+          "id": 51007, "status": "New", "priority": "Critical",
+          "summary": "Staff pasted a client tax file into personal ChatGPT",
+          "contactId": 9101,
+          "initialDescription": "Priya Shah from Northline CPA. One of our juniors pasted a T1 summary for a client (SIN 046 454 286) into a personal ChatGPT account to 'clean up the formatting'. Also found an OpenAI key in our shared drive: sk-proj-4fJ9xQ2mZr7Lw8Tn3Vb6Yk1Hs. Please advise what to do and lock it down.",
+          "notes": [
+            { "by": "tech", "text": "Key looks like it's from the old bookkeeping script on 192.168.10.12." }
+          ]
+        }
+      ],
+      "extraNames": []
+    }
+  }
+}

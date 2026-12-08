@@ -1,0 +1,10 @@
+{
+  "name": "governed-psa-connector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A sample governed MCP connector: PSA tickets go to the model with client data masked, then come back restored. Per-tenant policy and an audit log.",
+  "bin": { "governed-psa-connector": "server.js" },
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.17.0", "zod": "^3.25.0" }
+}
